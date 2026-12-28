@@ -1,5 +1,7 @@
 # Loopwell Crochet Bouquets
 
+link-https://ravel-website-one.vercel.app/
+
 A fully developed demo website for **Loopwell**, a handmade crochet bouquet business. Visitors can explore the bouquets, customize a bunch, and try the demo shopping bag. The demo does not process real payments or orders.
 
 ## Live now
@@ -21,6 +23,4 @@ The Loopwell demo website is live: [Visit the website](https://loopwell-run.verc
 
 6. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Update the live website
 
-The website is connected to the `sayemhasan17/Loopwell` GitHub repository on Vercel. When you push changes to the `main` branch on GitHub, Vercel will build and publish the updated website automatically.
