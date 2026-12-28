@@ -2,6 +2,10 @@
 
 A fully developed demo website for **Loopwell**, a handmade crochet bouquet business. Visitors can explore the bouquets, customize a bunch, and try the demo shopping bag. The demo does not process real payments or orders.
 
+## Live website
+
+Visit the [Loopwell demo website](https://loopwell-run.vercel.app/).
+
 ## Run the website on your computer
 
 1. Install [Node.js](https://nodejs.org/).
@@ -17,6 +21,6 @@ A fully developed demo website for **Loopwell**, a handmade crochet bouquet busi
 
 6. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Put the website online
+## Update the live website
 
-When you're ready, sign in to [Vercel](https://vercel.com/), choose **Add New > Project**, and import the `sayemhasan17/Loopwell` GitHub repository. Then choose **Deploy**. Vercel will build and publish the website for you.
+The website is connected to the `sayemhasan17/Loopwell` GitHub repository on Vercel. When you push changes to the `main` branch on GitHub, Vercel will build and publish the updated website automatically.
