@@ -1,20 +1,22 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Loopwell Crochet Bouquets
 
-# Run and deploy your AI Studio app
+A fully developed demo website for **Loopwell**, a handmade crochet bouquet business. Visitors can explore the bouquets, customize a bunch, and try the demo shopping bag. The demo does not process real payments or orders.
 
-This contains everything you need to run your app locally.
+## Run the website on your computer
 
-View your app in AI Studio: https://ai.studio/apps/98bed01f-4ed9-4f00-98cb-e99312faab8a
+1. Install [Node.js](https://nodejs.org/).
+2. Download this repository from GitHub using **Code > Download ZIP**, then unzip it.
+3. Open the unzipped `Loopwell` folder in Visual Studio Code.
+4. Open **Terminal > New Terminal** in Visual Studio Code.
+5. Run these commands one at a time:
 
-## Run Locally
+   ```bash
+   npm install
+   npm run dev
+   ```
 
-**Prerequisites:**  Node.js
+6. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
+## Put the website online
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+When you're ready, sign in to [Vercel](https://vercel.com/), choose **Add New > Project**, and import the `sayemhasan17/Loopwell` GitHub repository. Then choose **Deploy**. Vercel will build and publish the website for you.

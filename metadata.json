@@ -1,6 +1,5 @@
 {
   "name": "loopwell.",
-  "description": "Crochet bouquets, made to be kept. A handmade floral showcase with raw WebGL2 intro bloom, knitted ribbon transitions, and a scroll-gathered finale.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "description": "A fully developed demo website for Loopwell, a handmade crochet bouquet business.",
+  "requestFramePermissions": []
 }
