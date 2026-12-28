@@ -2,9 +2,9 @@
 
 A fully developed demo website for **Loopwell**, a handmade crochet bouquet business. Visitors can explore the bouquets, customize a bunch, and try the demo shopping bag. The demo does not process real payments or orders.
 
-## Live website
+## Live now
 
-Visit the [Loopwell demo website](https://loopwell-run.vercel.app/).
+The Loopwell demo website is live: [Visit the website](https://loopwell-run.vercel.app/).
 
 ## Run the website on your computer
 
